@@ -22,7 +22,7 @@ subtitle: "{edition_sub}"
 author:
   - "서울대학교 인문대학 협동과정 기록학전공"
   - "저자: 안대진"
-date: "초판 2026년 9월 3일 · 개정 2026년 11월 10일 (v1.30)"
+date: "초판 2026년 9월 3일 · 개정 2026년 12월 25일 (v1.31)"
 lang: ko
 toc-title: "목차"
 abstract-title: "강좌 안내"
@@ -57,7 +57,7 @@ def body_parts():
             t = student_adjust(strip_answer_boxes(t), stem)
         if student_only and stem == "00_front":
             t = t.replace("이 책 맨 뒤의 부록 「토론 쟁점 해설」에 모아 두었다.",
-                          "부록 「토론 쟁점 해설」로 묶어 학기 종료(2026년 12월) 후 공개한다. 이 판에는 부록 A가 실려 있지 않다.")
+                          "부록 「토론 쟁점 해설」로 묶었다. 이 판에는 실려 있지 않고, 온라인판(https://wikidocs.net/book/21081)과 배포본 PDF에 실려 있다.")
         if stem != "00_front":
             t = add_intro(t)
         parts.append(convert_footnotes(t, "c" + stem[:2]))
