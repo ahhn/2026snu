@@ -5,7 +5,7 @@
 서울대학교 인문대학 협동과정 기록학전공 「기록정보서비스론」(2026학년도 2학기) 강의교재입니다.
 
 - 온라인판(전자책): <https://wikidocs.net/book/21081>
-- 인쇄본 PDF: **[내려받기](https://github.com/ahhn/2026snu/releases/latest/download/archival-reference-services-2026.pdf)** · [저장소에서 보기](dist/archival-reference-services-2026.pdf) — v1.31부터 **부록 A 「토론 쟁점 해설」(모범 답안)이 실려 있습니다**
+- 인쇄본 PDF: **[내려받기 (247쪽, 3.3MB)](https://github.com/ahhn/2026snu/raw/main/dist/archival-reference-services-2026.pdf)** · [미리보기](dist/archival-reference-services-2026.pdf) — v1.31부터 **부록 A 「토론 쟁점 해설」(모범 답안)이 실려 있습니다**
 - 저자: 안대진 · <djahhn@gmail.com>
 - **초판 2026년 9월 3일 · 최신판 v1.31 (2026년 12월 25일)** — 변경 내용은 [CHANGELOG](CHANGELOG.md), 판별 발행일은 [`back/colophon.md`](back/colophon.md)의 개정 내역 참조
 
